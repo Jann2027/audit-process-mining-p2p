@@ -1,4 +1,4 @@
-# process-mining-audit
+# audit-process-mining-p2p
 
 Process mining and control testing on a purchase-to-pay (P2P) event log, written the way I would
 approach it in an internal audit: discover the process, check it against a normative model, then
@@ -180,4 +180,4 @@ download nor Graphviz.
 
 ---
 
-Utku Fidan, internal audit data analytics lead. [utkufidan.com](https://utkufidan.com)
+
